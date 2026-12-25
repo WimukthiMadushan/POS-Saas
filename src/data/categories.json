@@ -1,0 +1,13 @@
+[
+  { "key": "rice", "nameEn": "Rice & Grains", "nameSi": "සහල් සහ ධාන්‍ය" },
+  { "key": "grocery", "nameEn": "Groceries", "nameSi": "සිල්ලර බඩු" },
+  { "key": "spices", "nameEn": "Spices", "nameSi": "කුළුබඩු" },
+  { "key": "drinks", "nameEn": "Tea & Drinks", "nameSi": "තේ සහ පාන වර්ග" },
+  { "key": "dairy", "nameEn": "Milk & Dairy", "nameSi": "කිරි නිෂ්පාදන" },
+  { "key": "snacks", "nameEn": "Biscuits & Snacks", "nameSi": "බිස්කට් සහ කෙටි කෑම" },
+  { "key": "bakery", "nameEn": "Bakery", "nameSi": "බේකරි" },
+  { "key": "veg", "nameEn": "Vegetables", "nameSi": "එළවළු" },
+  { "key": "fruit", "nameEn": "Fruits", "nameSi": "පලතුරු" },
+  { "key": "household", "nameEn": "Household", "nameSi": "ගෘහ භාණ්ඩ" },
+  { "key": "care", "nameEn": "Personal Care", "nameSi": "පෞද්ගලික සත්කාර" }
+]

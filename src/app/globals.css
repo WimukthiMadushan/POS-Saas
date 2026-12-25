@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Sinhala needs a little more line height to fit vowel signs. */
+:lang(si) body {
+  line-height: 1.6;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Receipt (HTML)                                                      */
+/* ------------------------------------------------------------------ */
+.receipt {
+  font-family: var(--font-sinhala), var(--font-sans), sans-serif;
+  color: #000;
+  background: #fff;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.receipt-58mm { width: 48mm; padding: 2mm; }
+.receipt-80mm { width: 72mm; padding: 3mm; }
+.receipt-a4 { width: 180mm; padding: 8mm; font-size: 13px; }
+.receipt hr { border: 0; border-top: 1px dashed #000; margin: 4px 0; }
+
+#print-root { display: none; }
+
+@media print {
+  body.printing-receipt > *:not(#print-root) { display: none !important; }
+  body.printing-receipt #print-root { display: block !important; }
+  html, body { background: #fff !important; margin: 0; padding: 0; }
+  .receipt { box-shadow: none !important; }
+  .receipt-image { display: block; }
+  .receipt-image-58mm { width: 48mm; }
+  .receipt-image-80mm { width: 72mm; }
+  .receipt-image-a4 { width: 120mm; margin: 0 auto; }
+  .no-print { display: none !important; }
+  .label-sheet { display: grid !important; }
+}
